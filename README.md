@@ -1,28 +1,23 @@
 # Robotika - Kit iMCLab
 
-Nama : (Danu Satrio)
-NPM  : (24081010017)
+Danu Satrio (24081010017)
 
 ## ETS
 
-- [Modul 1 - Basic robotika iMCLab](ETS/Modul1_Basic_Robotika_iMCLab/)
-  - Kode: [ETS/Modul1_Basic_Robotika_iMCLab/](ETS/Modul1_Basic_Robotika_iMCLab/)
-  - Laporan: [README.md](ETS/Modul1_Basic_Robotika_iMCLab/README.md)
-- [Modul 2 - Python + iMCLab](ETS/Modul2_Python_iMCLab/)
-  - Kode: [ETS/Modul2_Python_iMCLab/](ETS/Modul2_Python_iMCLab/)
-  - Laporan: [README.md](ETS/Modul2_Python_iMCLab/README.md)
-- [Modul 3 - iMCLab berbasis Blynk](ETS/Modul3_Blynk_iMCLab/)
-  - Kode: [ETS/Modul3_Blynk_iMCLab/](ETS/Modul3_Blynk_iMCLab/)
-  - Laporan: [README.md](ETS/Modul3_Blynk_iMCLab/README.md)
-- [Modul 4 - OTA (BasicOTA dan AP_Mode)](ETS/Modul4_OTA_Blynk/)
-  - Kode: [ETS/Modul4_OTA_Blynk/](ETS/Modul4_OTA_Blynk/)
-  - Laporan: [README.md](ETS/Modul4_OTA_Blynk/README.md)
+| Modul | Materi | Kode | Laporan |
+| --- | --- | --- | --- |
+| 1 | Dasar robotika dengan iMCLab | [Kode](ETS/Modul1_Basic_Robotika_iMCLab/) | [Laporan](ETS/Modul1_Basic_Robotika_iMCLab/README.md) |
+| 2 | Python + iMCLab | [Kode](ETS/Modul2_Python_iMCLab/) | [Laporan](ETS/Modul2_Python_iMCLab/README.md) |
+| 3 | iMCLab berbasis Blynk | [Kode](ETS/Modul3_Blynk_iMCLab/) | [Laporan](ETS/Modul3_Blynk_iMCLab/README.md) |
+| 4 | OTA (BasicOTA dan AP_Mode) | [Kode](ETS/Modul4_OTA_Blynk/) | [Laporan](ETS/Modul4_OTA_Blynk/README.md) |
 
-Ringkasan ETS: [ETS/README.md](ETS/README.md)
+[Ringkasan ETS](ETS/README.md)
 
 ## EAS
 
-Sudah selesai. Lihat [EAS/README.md](EAS/README.md).
+Untuk tugas EAS, saya menggunakan YOLOv8n untuk mendeteksi parfum dan tumbler lewat kamera. Saat objek sudah dekat, robot BNU Gen 2 berhenti jika mendeteksi tumbler dan belok kiri jika mendeteksi parfum.
+
+[Dokumentasi EAS](EAS/README.md)
 
 ## Status
 
