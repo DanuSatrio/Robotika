@@ -22,14 +22,14 @@ Ringkasan ETS: [ETS/README.md](ETS/README.md)
 
 ## EAS
 
-Belum dimulai. Lihat [EAS/README.md](EAS/README.md).
+Sudah selesai. Lihat [EAS/README.md](EAS/README.md).
 
 ## Status
 
 | Tugas | Status |
 |-------|--------|
 | ETS | 4 modul selesai |
-| EAS | Belum dimulai |
+| EAS | Sudah selesai |
 
 ## Menjalankan kode
 
